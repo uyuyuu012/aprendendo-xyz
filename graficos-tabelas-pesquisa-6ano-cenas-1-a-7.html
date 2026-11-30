@@ -559,7 +559,8 @@ mark.hl.on {
       <div>
         <p id="g" class="mb-1 font-semibold text-amber-300"></p>
         <h1 id="t" class="mb-4 text-[clamp(26px,3.6vw,42px)] font-extrabold leading-tight"></h1>
-        <button onclick="unidades()" id="menu" type="button" class="btn !bg-amber-300 px-8 py-3.5 text-[20px] !text-[#10243a]"
+        <button onclick="unidades()" id="menu" type="button"
+          class="btn !bg-amber-300 px-8 py-3.5 text-[20px] !text-[#10243a]"
           style="display:none;margin:8px auto 0">Voltar para o menu</button>
         <ul id="items" class="grid gap-3"></ul>
       </div>
@@ -606,8 +607,11 @@ mark.hl.on {
       <span class="ml-auto text-[15px] opacity-80"><span id="score"></span> · <span id="count"></span></span>
     </div>
   </div>
+
   <script>
-    
+    function unidades() {
+      location.href = "unidades.html"
+    }
   </script>
   <script src="src/JS/graficos-6ano-protegido.js">
   </script>
