@@ -1,8 +1,8 @@
+
 <!DOCTYPE html>
 <html class="overscroll-x-none" lang="pt-br">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -10,11 +10,57 @@
 
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
+    <style>
+        body {
+            background: #10243a;
+            color: #f2efe6;
+        }
+
+        .unidade {
+            background: #1b3a5c;
+            border: 2px solid #fcd34d;
+            color: #f2efe6;
+            border-radius: 12px;
+            transition: background 0.2s, transform 0.2s;
+        }
+
+        .unidade:hover {
+            background: #27507d;
+            transform: translateY(-2px);
+        }
+
+        .unidade:focus-visible,
+        button:focus-visible {
+            outline: 3px solid #fcd34d;
+            outline-offset: 3px;
+        }
+
+        #aside {
+            background: #1b3a5c;
+            border-left: 2px solid #fcd34d;
+        }
+
+        .botao-fechar {
+            background: #fcd34d;
+            color: #10243a;
+            border: 2px solid #10243a;
+            transition: background 0.2s;
+        }
+
+        .botao-fechar:hover {
+            background: #fbbf24;
+        }
+
+        #botoesMenu {
+            color: #f2efe6;
+        }
+    </style>
 </head>
 
-<body class="overscroll-x-none bg-white min-h-screen">
+<body class="overscroll-x-none min-h-screen">
 
     <div class="flex min-h-screen relative">
 
@@ -26,14 +72,14 @@
 
                 <!-- Logo -->
                 <button onclick="home()"
-                    class="w-24 h-24 md:w-32 md:h-32 bg-yellow-400 border-4 border-[#303638] rounded-[20px] rotate-[-5deg] flex items-center justify-center">
-                    <i class="fa-solid fa-graduation-cap text-[#303638] text-3xl md:text-4xl rotate-[5deg]"></i>
+                    class="w-24 h-24 md:w-32 md:h-32 bg-amber-300 border-4 border-[#10243a] rounded-[20px] rotate-[-5deg] flex items-center justify-center shadow-lg">
+
+                    <i class="fa-solid fa-graduation-cap text-[#10243a] text-3xl md:text-4xl rotate-[5deg]"></i>
+
                 </button>
 
                 <!-- Nome -->
-                <h1 class="text-[#ed3945]
-                    text-2xl sm:text-3xl lg:text-4xl
-                    font-bold">
+                <h1 class="text-amber-300 text-2xl sm:text-3xl lg:text-4xl font-extrabold">
                     Aprendendo XYZ - Unidades
                 </h1>
 
@@ -41,150 +87,148 @@
 
 
             <!-- Unidades -->
-            <section id="unidades" class="px-5 sm:px-8 lg:px-10">
+            <section id="unidades" class="px-5 sm:px-8 lg:px-10 pb-10">
 
                 <!-- Unidade 1 -->
                 <div class="pb-6">
+                    <button id="unidade1" onclick="abrirMenu(1)"
+                        class="unidade min-h-20 w-full lg:w-1/2 mx-auto px-4 py-4 flex items-center justify-center">
 
-                    <button id="unidade1" onclick="abrirMenu(1)" class="h-auto min-h-20 w-full lg:w-1/2
-                        mx-auto px-4 py-4
-                        bg-red-600 border-4 border-[#303638]
-                        rounded-[20px]
-                        flex items-center justify-center">
-
-                        <h1 class="text-white text-base sm:text-lg lg:text-xl text-center">
+                        <h2 class="text-base sm:text-lg lg:text-xl font-semibold text-center">
                             Unidade 1 - Sistemas de numeração e números naturais
-                        </h1>
+                        </h2>
 
                     </button>
-
                 </div>
 
 
                 <!-- Unidade 2 -->
                 <div class="pb-6">
+                    <button id="unidade2" onclick="abrirMenu(2)"
+                        class="unidade min-h-20 w-full lg:w-1/2 mx-auto px-4 py-4 flex items-center justify-center">
 
-                    <button id="unidade2" onclick="abrirMenu(2)" class="h-auto min-h-20 w-full lg:w-1/2
-                        mx-auto px-4 py-4
-                        bg-red-600 border-4 border-[#303638]
-                        rounded-[20px]
-                        flex items-center justify-center">
-
-                        <h1 class="text-white text-base sm:text-lg lg:text-xl text-center">
-                            Unidade 2 - Sólidos geométricos e polígonos
-                        </h1>
+                        <h2 class="text-base sm:text-lg lg:text-xl font-semibold text-center">
+                            Unidade 2 – Sólidos geométricos
+                        </h2>
 
                     </button>
-
                 </div>
 
 
                 <!-- Unidade 3 -->
                 <div class="pb-6">
+                    <button id="unidade3" onclick="abrirMenu(3)"
+                        class="unidade min-h-20 w-full lg:w-1/2 mx-auto px-4 py-4 flex items-center justify-center">
 
-                    <button id="unidade3" onclick="abrirMenu(3)" class="h-auto min-h-20 w-full lg:w-1/2
-                        mx-auto px-4 py-4
-                        bg-red-600 border-4 border-[#303638]
-                        rounded-[20px]
-                        flex items-center justify-center">
-
-                        <h1 class="text-white text-base sm:text-lg lg:text-xl text-center">
-                            Unidade 3 - Desenho geométrico e o plano cartesiano
-                        </h1>
+                        <h2 class="text-base sm:text-lg lg:text-xl font-semibold text-center">
+                            Unidade 3 – Polígonos e Desenho geométrico
+                        </h2>
 
                     </button>
-
                 </div>
 
 
                 <!-- Unidade 4 -->
                 <div class="pb-6">
+                    <button id="unidade4" onclick="abrirMenu(4)"
+                        class="unidade min-h-20 w-full lg:w-1/2 mx-auto px-4 py-4 flex items-center justify-center">
 
-                    <button id="unidade4" onclick="abrirMenu(4)" class="h-auto min-h-20 w-full lg:w-1/2
-                        mx-auto px-4 py-4
-                        bg-red-600 border-4 border-[#303638]
-                        rounded-[20px]
-                        flex items-center justify-center">
-
-                        <h1 class="text-white text-base sm:text-lg lg:text-xl text-center">
-                            Unidade 4 - Múltiplos e divisores dos números naturais
-                        </h1>
+                        <h2 class="text-base sm:text-lg lg:text-xl font-semibold text-center">
+                            Unidade 4 – Plano cartesiano
+                        </h2>
 
                     </button>
-
                 </div>
 
 
                 <!-- Unidade 5 -->
                 <div class="pb-6">
+                    <button id="unidade5" onclick="abrirMenu(5)"
+                        class="unidade min-h-20 w-full lg:w-1/2 mx-auto px-4 py-4 flex items-center justify-center">
 
-                    <button id="unidade5" onclick="abrirMenu(5)" class="h-auto min-h-20 w-full lg:w-1/2
-                        mx-auto px-4 py-4
-                        bg-red-600 border-4 border-[#303638]
-                        rounded-[20px]
-                        flex items-center justify-center">
-
-                        <h1 class="text-white text-base sm:text-lg lg:text-xl text-center">
-                            Unidade 5 - Estudo das Frações
-                        </h1>
+                        <h2 class="text-base sm:text-lg lg:text-xl font-semibold text-center">
+                            Unidade 5 – Ampliação e Redução
+                        </h2>
 
                     </button>
-
                 </div>
 
 
                 <!-- Unidade 6 -->
                 <div class="pb-6">
+                    <button id="unidade6" onclick="abrirMenu(6)"
+                        class="unidade min-h-20 w-full lg:w-1/2 mx-auto px-4 py-4 flex items-center justify-center">
 
-                    <button id="unidade6" onclick="abrirMenu(6)" class="h-auto min-h-20 w-full lg:w-1/2
-                        mx-auto px-4 py-4
-                        bg-red-600 border-4 border-[#303638]
-                        rounded-[20px]
-                        flex items-center justify-center">
-
-                        <h1 class="text-white text-base sm:text-lg lg:text-xl text-center">
-                            Unidade 6 - Números racionais na forma decimal
-                        </h1>
+                        <h2 class="text-base sm:text-lg lg:text-xl font-semibold text-center">
+                            Unidade 6 - Múltiplos e divisores dos números naturais
+                        </h2>
 
                     </button>
-
                 </div>
 
 
                 <!-- Unidade 7 -->
                 <div class="pb-6">
+                    <button id="unidade7" onclick="abrirMenu(7)"
+                        class="unidade min-h-20 w-full lg:w-1/2 mx-auto px-4 py-4 flex items-center justify-center">
 
-                    <button id="unidade7" onclick="abrirMenu(7)" class="h-auto min-h-20 w-full lg:w-1/2
-                        mx-auto px-4 py-4
-                        bg-red-600 border-4 border-[#303638]
-                        rounded-[20px]
-                        flex items-center justify-center">
-
-                        <h1 class="text-white text-base sm:text-lg lg:text-xl text-center">
-                            Unidade 7 - Estatística e probabilidade
-                        </h1>
+                        <h2 class="text-base sm:text-lg lg:text-xl font-semibold text-center">
+                            Unidade 7 - Estudo das frações
+                        </h2>
 
                     </button>
-
                 </div>
 
 
                 <!-- Unidade 8 -->
                 <div class="pb-6">
+                    <button id="unidade8" onclick="abrirMenu(8)"
+                        class="unidade min-h-20 w-full lg:w-1/2 mx-auto px-4 py-4 flex items-center justify-center">
 
-                    <button id="unidade8" onclick="abrirMenu(8)" class="h-auto min-h-20 w-full lg:w-1/2
-                        mx-auto px-4 py-4
-                        bg-red-600 border-4 border-[#303638]
-                        rounded-[20px]
-                        flex items-center justify-center">
-
-                        <h1 class="text-white text-base sm:text-lg lg:text-xl text-center">
-                            Unidade 8 - Noções de grandeza e medidas
-                        </h1>
+                        <h2 class="text-base sm:text-lg lg:text-xl font-semibold text-center">
+                            Unidade 8 – Números racionais na forma decimal
+                        </h2>
 
                     </button>
-
                 </div>
+
+
+                <!-- Unidade 9 -->
+                <div class="pb-6">
+                    <button id="unidade9" onclick="abrirMenu(9)"
+                        class="unidade min-h-20 w-full lg:w-1/2 mx-auto px-4 py-4 flex items-center justify-center">
+
+                        <h2 class="text-base sm:text-lg lg:text-xl font-semibold text-center">
+                            Unidade 9 - Probabilidade
+                        </h2>
+
+                    </button>
+                </div>
+
+
+                <!-- Unidade 10 -->
+                <div class="pb-6">
+                    <button id="unidade10" onclick="abrirMenu(10)"
+                        class="unidade min-h-20 w-full lg:w-1/2 mx-auto px-4 py-4 flex items-center justify-center">
+
+                        <h2 class="text-base sm:text-lg lg:text-xl font-semibold text-center">
+                            Unidade 10 - Estatística
+                        </h2>
+
+                    </button>
+                </div>
+
+                <div class="pb-6">
+                    <button id="unidade10" onclick="abrirMenu(11)"
+                        class="unidade min-h-20 w-full lg:w-1/2 mx-auto px-4 py-4 flex items-center justify-center">
+
+                        <h2 class="text-base sm:text-lg lg:text-xl font-semibold text-center">
+                            Unidade 11 - Noções de grandeza e medidas
+                        </h2>
+
+                    </button>
+                </div>
+
 
             </section>
 
@@ -192,36 +236,27 @@
 
 
         <!-- Menu lateral -->
-        <aside id="aside" class="fixed top-0 right-0 z-50
-            w-0 h-screen
-            overflow-hidden
-            bg-gray-400
-            transition-all duration-300">
+        <aside id="aside"
+            class="fixed top-0 right-0 z-50 w-0 h-screen overflow-hidden transition-all duration-300">
 
             <div class="w-full h-full p-5 sm:p-8 overflow-y-auto">
 
                 <!-- Cabeçalho do menu -->
-                <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center justify-between mb-6 gap-4">
 
-                    <h2 class="text-2xl sm:text-3xl text-white font-bold">
-                        Menu
+                    <h2 class="text-amber-300 text-2xl sm:text-3xl font-extrabold">
+                        Assuntos Tratados:
                     </h2>
 
-
                     <!-- Botão fechar -->
-                    <button onclick="abrirMenu()" class="w-12 h-12
-                        bg-red-600
-                        border-4 border-[#303638]
-                        rounded-full
-                        flex items-center justify-center
-                        hover:bg-red-700 transition">
+                    <button onclick="abrirMenu()"
+                        class="botao-fechar w-12 h-12 rounded-full flex items-center justify-center shrink-0">
 
-                        <i class="fa-solid fa-arrow-right text-white"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
 
                     </button>
 
                 </div>
-
 
 
                 <div id="botoesMenu"></div>
@@ -236,8 +271,7 @@
     <!-- Math.js -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/14.0.1/math.js"></script>
 
-
-    <!-- Seu JavaScript -->
+    <!-- JavaScript -->
     <script src="./src/JS/script-protegido.js"></script>
 
 </body>
