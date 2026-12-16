@@ -79,10 +79,15 @@ button:disabled,select:disabled{opacity:.45;cursor:not-allowed}
         </p>
         <h1 class="mb-4 text-[clamp(26px,3.6vw,42px)] font-extrabold leading-tight" id="t">
         </h1>
-        <button onclick="unidades()" class="btn !bg-amber-300 px-8 py-3.5 text-[20px] !text-[#10243a]" id="menu"
+        <button class="btn !bg-amber-300 px-8 py-3.5 text-[20px] !text-[#10243a]" id="menu"
           style="display:none;margin:8px auto 0" type="button">
           Voltar para o menu
         </button>
+        <script>
+          document.getElementById("menu").addEventListener("click", () => {
+            window.location.href = "unidades.html";
+          });
+        </script>
         <ul class="grid gap-3" id="items">
         </ul>
       </div>
