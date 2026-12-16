@@ -82,7 +82,7 @@ const linksUnidades = {
     5: "geometria-unidade5.html",
     6: "multiplos-divisores-cenas-1-a-6.html",
     7: "geometria-unidade7.html",
-    8: "fracoes.html",
+    8: "6ano-fracoes.html",
     9: "#",
     10: "graficos-tabelas-pesquisa-6ano-cenas-1-a-7.html",
     11:"#"
